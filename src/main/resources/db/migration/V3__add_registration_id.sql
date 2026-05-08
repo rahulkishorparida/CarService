@@ -1,0 +1,2 @@
+ALTER TABLE car
+ADD COLUMN registration_id VARCHAR(50) UNIQUE;
